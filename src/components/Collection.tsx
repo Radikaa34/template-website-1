@@ -28,7 +28,7 @@ export default function Collection({ addToBag }: CollectionProps) {
         <div className="collection-grid">
             <article className="product-card">
             <div className="product-image">
-                <img src={`${base}blazer.jpeg`} alt="Relaxed tailored blazer" />
+                <img src="blazer.jpeg" alt="Relaxed tailored blazer" />
                 <span className="product-number">01</span>
             </div>
             <div className="product-info">

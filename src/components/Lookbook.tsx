@@ -11,12 +11,12 @@ export default function Lookbook() {
 
         <div className="lookbook-grid">
             <div className="lookbook-photo lookbook-photo-one">
-            <img src={`${base}cas.jpeg`} alt="VÉRA editorial look one" />
+            <img src="cas.jpeg" alt="VÉRA editorial look one" />
             <span>01 — AFTER HOURS</span>
             </div>
 
             <div className="lookbook-photo lookbook-photo-two">
-            <img src={`${base}street.jpeg`} alt="VÉRA editorial look two" />
+            <img src="street.jpeg" alt="VÉRA editorial look two" />
             <span>02 — THE CITY EDIT</span>
             </div>
 
