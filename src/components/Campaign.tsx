@@ -1,5 +1,4 @@
-import Image from "next/image";
-
+import { base } from "@/lib/base";
 export default function Campaign() {
   return (
     <section id="campaign" className="campaign-section">
@@ -18,7 +17,7 @@ export default function Campaign() {
         </div>
 
         <div className="campaign-image">
-            <img src="/campaign.jpeg" alt="VÉRA fashion campaign" />
+            <img src={`${base}/campaign.jpeg`} alt="VÉRA fashion campaign" />
             <span>VÉRA — 2026</span>
         </div>
     </section>

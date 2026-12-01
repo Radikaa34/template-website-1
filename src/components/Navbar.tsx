@@ -1,3 +1,4 @@
+import { base } from "@/lib/base";
 type NavbarProps = {
   bagCount: number;
 };

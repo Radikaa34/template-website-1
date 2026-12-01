@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { base } from "@/lib/base";
 type CollectionProps = {
   addToBag: (product: string) => void;
 };
@@ -27,7 +28,7 @@ export default function Collection({ addToBag }: CollectionProps) {
         <div className="collection-grid">
             <article className="product-card">
             <div className="product-image">
-                <img src="blazer.jpeg" alt="Relaxed tailored blazer" />
+                <img src={`${base}blazer.jpeg`} alt="Relaxed tailored blazer" />
                 <span className="product-number">01</span>
             </div>
             <div className="product-info">
@@ -46,7 +47,7 @@ export default function Collection({ addToBag }: CollectionProps) {
 
             <article className="product-card">
             <div className="product-image">
-                <img src="/black_dress.jpeg" alt="Minimal black dress" />
+                <img src={`${base}/black_dress.jpeg`} alt="Minimal black dress" />
                 <span className="product-number">02</span>
             </div>
             <div className="product-info">
@@ -65,7 +66,7 @@ export default function Collection({ addToBag }: CollectionProps) {
 
             <article className="product-card">
             <div className="product-image">
-                <img src="/casual.jpeg" alt="Modern casual outfit" />
+                <img src={`${base}/casual.jpeg`} alt="Modern casual outfit" />
                 <span className="product-number">03</span>
                 
             </div>
@@ -84,7 +85,7 @@ export default function Collection({ addToBag }: CollectionProps) {
 
             <article className="product-card">
             <div className="product-image">
-                <img src="/soft.jpeg" alt="Elegant neutral outfit" />
+                <img src={`${base}/soft.jpeg`} alt="Elegant neutral outfit" />
                 <span className="product-number">04</span>
             </div>
             <div className="product-info">

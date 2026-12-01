@@ -1,6 +1,6 @@
 import OrbitWords from "./Orbit";
 import Image from "next/image";
-
+import { base } from "@/lib/base";
 export default function Hero() {
   return (
     <section id="home" className="hero">
@@ -26,7 +26,7 @@ export default function Hero() {
 
       <div className="hero-visual" style={{ isolation: "isolate" }}>
         <Image
-          src="/vera.png"
+          src={`${base}/vera.png`}
           alt="VÉRA fashion campaign"
           fill
           priority

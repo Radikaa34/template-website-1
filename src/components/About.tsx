@@ -1,3 +1,4 @@
+import { base } from "@/lib/base";
 export default function About() {
   return (
     
@@ -23,7 +24,7 @@ export default function About() {
         <div className="about-editorial">
             <div className="about-image-wrap">
             <img
-                src="/ab.jpeg"
+                src={`${base}/ab.jpeg`}
                 alt="VÉRA fashion editorial"
                 className="about-image"
             />

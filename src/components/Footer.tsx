@@ -1,5 +1,4 @@
-import Image from "next/image";
-
+import { base } from "@/lib/base";
 export default function Footer() {
   return (
     <footer className="vera-footer">
