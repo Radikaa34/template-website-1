@@ -16,7 +16,7 @@ export default function Lookbook() {
             </div>
 
             <div className="lookbook-photo lookbook-photo-two">
-            <img src={`${base}Street.jpeg`} alt="VÉRA editorial look two" />
+            <img src="Street.jpeg" alt="VÉRA editorial look two" />
             <span>02 — THE CITY EDIT</span>
             </div>
 
