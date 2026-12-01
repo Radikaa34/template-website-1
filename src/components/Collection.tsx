@@ -72,6 +72,7 @@ export default function Collection({ addToBag }: CollectionProps) {
             </div>
             <div className="product-info">
                 <h3>OFF-DUTY DENIM</h3>
+                <p>₹2,499</p>
                 <button className={`add-to-bag ${addedProduct === "VÉRA TOP" ? "added" : "" }`}
                 onClick={() => {
                 addToBag("VÉRA TOP");
