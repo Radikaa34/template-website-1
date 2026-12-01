@@ -17,7 +17,7 @@ export default function Campaign() {
         </div>
 
         <div className="campaign-image">
-            <img src="/Campaign.jpeg" alt="VÉRA fashion campaign" />
+            <img src={`${base}/Campaign.jpeg`} alt="VÉRA fashion campaign" />
             <span>VÉRA — 2026</span>
         </div>
     </section>
